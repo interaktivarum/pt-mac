@@ -1,0 +1,23 @@
+.q-page {
+  // min-height: auto !important;
+}
+
+.q-btn:not(.q-default .q-btn) {
+  // transition: all 0.2s;
+  // background: var(--q-color-pBg);
+  // color: var(--q-color-pFg);
+}
+
+// .q-btn .q-focus-helper:not(.q-default .q-focus-helper) {
+//   display: none;
+// }
+
+// .q-btn:hover:not(:disabled) {
+//   // box-shadow: 2px 2px 0px black;
+//   // filter: brightness(1.25) contrast(0.85) // box-shadow: 0px 0px 0px black;
+//   filter: brightness(1.1) saturate(0.9) // box-shadow: 0px 0px 0px black;
+// }
+
+.q-separator {
+  margin: 10px 0 10px 0;
+}

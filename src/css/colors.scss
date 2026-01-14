@@ -1,0 +1,73 @@
+:root {
+    --q-color-pBg: #5DA271;
+    --q-color-pFg: white;
+    --q-color-sBg: #9e8965;
+    --q-color-sFg: white;
+}
+
+$pBg: var(--q-color-pBg);
+$pFg: var(--q-color-pFg);
+$sBg: var(--q-color-sBg);
+$sFg: var(--q-color-sFg);
+
+.bg-p {
+    background: $pBg !important;
+    color: $pFg !important;
+}
+
+.bg-pi {
+    background: $pFg !important;
+    color: $pBg !important;
+}
+
+.bg-pBg {
+    background: $pBg !important;
+}
+
+.text-pBg {
+    color: $pBg !important;
+}
+
+.bg-pFg {
+    background: $pFg !important;
+}
+
+.text-pFg {
+    color: $pFg !important;
+}
+
+// Secondary
+
+.bg-s {
+    background: $sBg !important;
+    color: $sFg !important;
+}
+
+.bg-si {
+    background: $sFg !important;
+    color: $sBg !important;
+}
+
+.bg-sBg {
+    background: $sBg !important;
+}
+
+.text-sBg {
+    color: $sBg !important;
+}
+
+.bg-sFg {
+    background: $sFg !important;
+}
+
+.text-sFg {
+    color: $sFg !important;
+}
+
+.bg-semi-transparent {
+    // background-color: rgba(255,255,255,0.1) !important;
+}
+
+.bg-semi-transparent-dark {
+    background-color: rgba(0,0,0,0.025) !important;
+}

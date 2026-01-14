@@ -1,1 +1,118 @@
 // app global css in SCSS form
+
+* {
+  scroll-behavior: smooth;
+}
+
+img {
+  max-width: 100%;
+}
+
+.overflow-scroll {
+  max-width: 100%;
+  overflow: scroll;
+}
+
+.max100 {
+  max-width: 100%;
+}
+
+hr {
+  border: 0;
+  height: 1px;
+  background-color: var(--q-color-pFg);
+  margin: 10px 0 10px 0;
+}
+
+.floating {
+  position: absolute;
+  top: 0;
+  right: 0;
+  transform: translate(25%, -25%);
+}
+
+.floating-left {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform: translate(-25%, -25%);
+}
+
+.floating-bottom {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  transform: translate(-25%, 25%);
+}
+
+.shadow {
+  box-shadow: 0px 0px 20px 20px rgba(0, 0, 0, 0.25);
+}
+
+.cover {
+  height: 200px;
+}
+
+.bordered {
+  border: 1px solid rgba(0, 0, 0, 0.25);
+}
+
+.bordered-tb {
+  border: 0px solid rgba(0, 0, 0, 0.25);
+  border-top-width: 1px;
+  border-bottom-width: 1px;
+}
+
+.bordered-r {
+  border-right: 1px solid rgba(0, 0, 0, 0.25);
+}
+
+.dashed {
+  border-style: dashed;
+}
+
+.bg-semi-transparent {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.bg-semi-transparent-dark {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+.fg-semi-transparent {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.fg-semi-transparent-dark {
+  color: rgba(0, 0, 0, 0.5);
+}
+
+.img-container {
+  background-size: contain !important;
+  background-repeat: no-repeat !important;
+}
+
+div:has(.make-column) {
+  display: flex;
+  flex-direction: column;
+}
+
+.no-box-shadow {
+  box-shadow: 0;
+}
+
+.opacity-70 {
+  filter: opacity(0.7);
+}
+
+p {
+  margin-bottom: 0.75em;
+}
+
+pre {
+  font-size: small;
+}
+
+.sortable-ghost {
+  filter: brightness(0.9);
+}
